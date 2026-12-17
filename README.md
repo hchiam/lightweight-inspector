@@ -119,3 +119,7 @@ bun run deploy
 if `bun run deploy` seems to have difficulty deploying to vercel via CLI, then a deploy webhook can instead be set up (to avoid having to change the github noreply email used in commits): <https://stackoverflow.com/questions/79011901/error-vercel-git-author-must-have-access-to-the-project-on-vercel-to-create-d> (and then `bun run deploy` is no longer necessary)
 
 </details>
+
+## github repo start date
+
+[feb 12th 2026](https://github.com/hchiam/lightweight-inspector/commit/f8b89276e2d40cf74e1f79db5997109b68c4c237)
